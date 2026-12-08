@@ -392,7 +392,7 @@
               </div>
               <div>
                 <label class="block font-semibold text-slate-700 mb-1">PIN Guru</label>
-                <input type="password" id="absenPin" placeholder="Contoh: 1234" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-pesantren-700" />
+                <input type="password" id="absenPin" placeholder="Contoh: 123456" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-pesantren-700" />
               </div>
             </div>
             <div>
@@ -402,7 +402,7 @@
             <button type="submit" class="w-full bg-pesantren-800 hover:bg-pesantren-700 text-white font-bold py-3 rounded-xl shadow transition">
               <i class="fa-solid fa-paper-plane mr-2"></i>Kirim Absensi Sekarang
             </button>
-            <p class="text-[11px] text-slate-500 text-center">PIN Demo: <b>1234</b> (Bisa dihubungkan ke Google Sheets Yayasan)</p>
+            <p class="text-[11px] text-slate-500 text-center">PIN Demo: <b>123456</b> (Bisa dihubungkan ke Google Sheets Yayasan)</p>
           </form>
         </div>
 
@@ -991,13 +991,12 @@
     setInterval(nextSlide, 8000);
 
     // 3. ABSENSI GURU LOGIC
-    const STORAGE_KEY = 'absensi_smp_nurul_anwar_v1';
-    const defaultData = [
-      { waktu: '06:55 WIB', nama: 'Sukardi, S.Pd, M.Pd.I', status: 'Hadir', ket: 'Apel Pagi & Supervisi' },
-      
-    ];
+    const STORAGE_KEY = 'absensi_smp_nurul_anwar_v2';
+    const LEGACY_STORAGE_KEY = 'absensi_smp_nurul_anwar_v1';
+    const defaultData = [];
 
     function getAbsensiData() {
+      localStorage.removeItem(LEGACY_STORAGE_KEY);
       const saved = localStorage.getItem(STORAGE_KEY);
       return saved ? JSON.parse(saved) : defaultData;
     }
@@ -1027,8 +1026,8 @@
     function submitAbsensi(e) {
       e.preventDefault();
       const pin = document.getElementById('absenPin').value.trim();
-      if (pin !== '1234') {
-        alert('PIN Guru tidak sesuai! Gunakan PIN demo: 1234');
+      if (pin !== '123456') {
+        alert('PIN Guru tidak sesuai! Gunakan PIN yang valid.');
         return;
       }
       const nama = document.getElementById('absenNama').value;
