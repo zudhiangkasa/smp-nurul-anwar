@@ -113,17 +113,16 @@
     </div>
   </header>
 
-  <!-- 1. HERO SLIDER DENGAN BACKGROUND GAMBAR -->
+  <!-- 1. HERO SLIDER DENGAN BACKGROUND GAMBAR (3 SLIDE) -->
   <section id="beranda" class="relative text-white overflow-hidden bg-pesantren-900">
 
-    <!-- Slide 1 -->
+    <!-- Slide 1: images/poster-spmb.jpg -->
     <div class="slide active relative min-h-[540px] items-start pt-7 md:pt-9 pb-14">
       <img
-        data-candidates="poster-spmb.jpg,poster-spmb.png,images/poster-spmb.jpg,sekolah.jpg"
+        data-candidates="images/poster-spmb.jpg,poster-spmb.jpg"
         alt="Background Sekolah dan Civitas SMP Nurul Anwar"
         class="hero-bg-img absolute inset-0 w-full h-full object-cover object-top z-0"
       />
-      <!-- Gradient tipis agar wajah tetap terlihat jelas namun teks sisi kiri & atas tetap tajam -->
       <div class="absolute inset-0 bg-gradient-to-r from-pesantren-950/75 via-pesantren-950/35 to-transparent z-10"></div>
       <div class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-pesantren-950/65 to-transparent z-10"></div>
 
@@ -156,7 +155,7 @@
             </div>
           </div>
 
-          <!-- Kanan: Kotak Jadwal & Biaya SPMB dinaikkan ke atas agar wajah guru tidak tertutup -->
+          <!-- Kanan: Kotak Jadwal & Biaya SPMB -->
           <div class="lg:col-span-5 lg:-mt-2">
             <div class="bg-pesantren-950/75 backdrop-blur-md border border-white/25 rounded-2xl p-4 md:p-5 shadow-2xl max-w-md ml-auto">
               <div class="flex items-center justify-between border-b border-white/15 pb-2.5 mb-3">
@@ -195,6 +194,7 @@
           <div class="flex gap-2">
             <button type="button" onclick="setSlide(0)" class="dot-0 w-8 h-2.5 rounded-full bg-emas-400 transition-all shadow"></button>
             <button type="button" onclick="setSlide(1)" class="dot-1 w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow"></button>
+            <button type="button" onclick="setSlide(2)" class="dot-2 w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow"></button>
           </div>
           <div class="flex gap-2">
             <button type="button" onclick="prevSlide()" class="w-9 h-9 rounded-lg bg-black/50 hover:bg-black/70 flex items-center justify-center shadow"><i class="fa-solid fa-chevron-left"></i></button>
@@ -204,11 +204,11 @@
       </div>
     </div>
 
-    <!-- Slide 2 -->
+    <!-- Slide 2: images/sekolah1.jpg -->
     <div class="slide relative min-h-[540px] items-start pt-7 md:pt-9 pb-14">
       <img
-        data-candidates="sekolah.jpg,sekolah.png,images/sekolah.jpg,poster-spmb.jpg"
-        alt="Background Tenaga Pendidik SMP Nurul Anwar"
+        data-candidates="images/sekolah1.jpg,sekolah1.jpg"
+        alt="Background Sekolah dan Tenaga Pendidik SMP Nurul Anwar 1"
         class="hero-bg-img absolute inset-0 w-full h-full object-cover object-top z-0"
       />
       <div class="absolute inset-0 bg-gradient-to-r from-pesantren-950/75 via-pesantren-950/35 to-transparent z-10"></div>
@@ -260,6 +260,73 @@
           <div class="flex gap-2">
             <button type="button" onclick="setSlide(0)" class="dot-0 w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow"></button>
             <button type="button" onclick="setSlide(1)" class="dot-1 w-8 h-2.5 rounded-full bg-emas-400 transition-all shadow"></button>
+            <button type="button" onclick="setSlide(2)" class="dot-2 w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow"></button>
+          </div>
+          <div class="flex gap-2">
+            <button type="button" onclick="prevSlide()" class="w-9 h-9 rounded-lg bg-black/50 hover:bg-black/70 flex items-center justify-center shadow"><i class="fa-solid fa-chevron-left"></i></button>
+            <button type="button" onclick="nextSlide()" class="w-9 h-9 rounded-lg bg-black/50 hover:bg-black/70 flex items-center justify-center shadow"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3: images/sekolah2.jpg -->
+    <div class="slide relative min-h-[540px] items-start pt-7 md:pt-9 pb-14">
+      <img
+        data-candidates="images/sekolah2.jpg,sekolah2.jpg"
+        alt="Background Sekolah dan Tenaga Pendidik SMP Nurul Anwar 2"
+        class="hero-bg-img absolute inset-0 w-full h-full object-cover object-top z-0"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-pesantren-950/75 via-pesantren-950/35 to-transparent z-10"></div>
+      <div class="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-pesantren-950/65 to-transparent z-10"></div>
+
+      <div class="relative z-20 max-w-7xl mx-auto px-4 w-full flex flex-col justify-between min-h-[465px]">
+        <div class="grid lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-flex items-center gap-2 bg-pesantren-950/75 border border-emerald-400/60 text-emerald-200 text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+              <i class="fa-solid fa-award"></i> AGENDA AKADEMIK 2026/2027
+            </span>
+
+            <h2 class="text-3xl md:text-5xl font-extrabold leading-tight text-white shadow-judul">
+              "Prestasi itu Penting, <span class="text-emas-300">Jujur yang Utama!</span>"
+            </h2>
+
+            <p class="text-white text-sm md:text-base max-w-xl font-medium leading-relaxed shadow-teks bg-pesantren-950/35 backdrop-blur-[2px] p-3 rounded-xl border border-white/15">
+              Selamat menunaikan Penilaian Akhir Semester (PAS) Ganjil Tahun Ajaran 2026/2027 bagi seluruh siswa-siswi SMP Nurul Anwar. Tetap semangat, jujur, dan berikan hasil terbaik.
+            </p>
+
+            <div class="flex flex-wrap gap-3 pt-1">
+              <a href="#portal-pro" class="bg-emas-500 hover:bg-emas-400 text-slate-950 font-extrabold px-5 py-3 rounded-xl shadow-lg transition text-sm">
+                <i class="fa-solid fa-graduation-cap mr-2"></i>Cek Portal Akademik
+              </a>
+              <a href="#kegiatan" class="bg-pesantren-950/75 hover:bg-pesantren-900 border border-white/30 text-white font-semibold px-5 py-3 rounded-xl shadow transition text-sm">
+                Lihat Kegiatan Sekolah
+              </a>
+              <button type="button" onclick="openActiveHeroModal()" class="bg-black/55 hover:bg-black/75 border border-white/25 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow transition">
+                <i class="fa-solid fa-expand mr-1.5"></i>Lihat Gambar
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 lg:-mt-2">
+            <div class="bg-pesantren-950/75 backdrop-blur-md border border-white/25 rounded-2xl p-4 md:p-5 space-y-2.5 shadow-2xl max-w-md ml-auto">
+              <h3 class="font-bold text-sm text-emas-300 shadow-teks"><i class="fa-solid fa-star mr-2"></i>5 Pilar Pendidikan Kami</h3>
+              <ul class="space-y-1.5 text-xs text-white font-medium shadow-teks">
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emas-400"></i> Pembelajaran Kurikulum Merdeka</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emas-400"></i> Kelas Kitab Salaf Terstruktur</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emas-400"></i> Program Bimbingan TKA dan Olimpiade</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emas-400"></i> Program Tahfidz dan Pembinaan Karakter</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-emas-400"></i> Pendampingan Karir dan Konseling</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between mt-8 pt-3 border-t border-white/20">
+          <div class="flex gap-2">
+            <button type="button" onclick="setSlide(0)" class="dot-0 w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow"></button>
+            <button type="button" onclick="setSlide(1)" class="dot-1 w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow"></button>
+            <button type="button" onclick="setSlide(2)" class="dot-2 w-8 h-2.5 rounded-full bg-emas-400 transition-all shadow"></button>
           </div>
           <div class="flex gap-2">
             <button type="button" onclick="prevSlide()" class="w-9 h-9 rounded-lg bg-black/50 hover:bg-black/70 flex items-center justify-center shadow"><i class="fa-solid fa-chevron-left"></i></button>
@@ -472,7 +539,7 @@
           <div class="w-16 h-16 mx-auto rounded-full bg-emerald-700 text-white flex items-center justify-center text-2xl font-bold mb-3">SH</div>
           <h3 class="font-bold text-slate-900">SLAMET HARYANTO</h3>
           <p class="text-xs text-pesantren-700 font-semibold mt-0.5">Guru NAHWU, MABADI</p>
-          <span class="inline-block mt-3 text-[11px] bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">>Literasi Ilmu Nahwi & Mabadi</span>
+          <span class="inline-block mt-3 text-[11px] bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">Literasi Ilmu Nahwi & Mabadi</span>
         </div>
         <div class="bg-white rounded-2xl p-5 border border-slate-200 text-center shadow-sm">
           <div class="w-16 h-16 mx-auto rounded-full bg-emerald-700 text-white flex items-center justify-center text-2xl font-bold mb-3">NI</div>
@@ -506,7 +573,7 @@
         </div>
         <div class="bg-white rounded-2xl p-5 border border-slate-200 text-center shadow-sm">
           <div class="w-16 h-16 mx-auto rounded-full bg-emerald-700 text-white flex items-center justify-center text-2xl font-bold mb-3">RC</div>
-          <h3 class="font-bold text-slate-900"></h3>RIMA CHOIROTU ARIFAH, S.Pd </h3>
+          <h3 class="font-bold text-slate-900">RIMA CHOIROTU ARIFAH, S.Pd</h3>
           <p class="text-xs text-pesantren-700 font-semibold mt-0.5">Guru TIK</p>
           <span class="inline-block mt-3 text-[11px] bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">Literasi Digital & Iptek</span>
         </div>
@@ -591,19 +658,19 @@
           <h2 class="text-2xl font-extrabold text-slate-900 mt-2 mb-4">Galeri Lingkungan & Foto Resmi</h2>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div class="rounded-xl overflow-hidden border border-slate-200 bg-white p-2 shadow-sm">
-              <img src="poster-spmb.jpg" alt="Foto Civitas SMP Nurul Anwar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-44 object-cover object-top rounded-lg cursor-pointer" onclick="openPosterModal('poster-spmb.jpg')" />
+              <img src="images/poster-spmb.jpg" alt="Foto Civitas SMP Nurul Anwar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-44 object-cover object-top rounded-lg cursor-pointer" onclick="openPosterModal('images/poster-spmb.jpg')" />
               <div class="hidden h-44 bg-pesantren-800 text-white rounded-lg flex-col items-center justify-center p-3 text-center">
                 <i class="fa-solid fa-image text-2xl text-emas-400 mb-1"></i>
-                <span class="text-xs font-bold">poster-spmb.jpg</span>
+                <span class="text-xs font-bold">images/poster-spmb.jpg</span>
               </div>
               <p class="text-xs text-slate-700 mt-2 font-semibold">Civitas Akademika & Siswa</p>
             </div>
 
             <div class="rounded-xl overflow-hidden border border-slate-200 bg-white p-2 shadow-sm">
-              <img src="sekolah.jpg" alt="Tenaga Pendidik SMP Nurul Anwar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-44 object-cover object-top rounded-lg cursor-pointer" onclick="openPosterModal('sekolah.jpg')" />
+              <img src="images/sekolah1.jpg" alt="Tenaga Pendidik SMP Nurul Anwar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-44 object-cover object-top rounded-lg cursor-pointer" onclick="openPosterModal('images/sekolah1.jpg')" />
               <div class="hidden h-44 bg-emerald-800 text-white rounded-lg flex-col items-center justify-center p-3 text-center">
                 <i class="fa-solid fa-school text-2xl text-emas-400 mb-1"></i>
-                <span class="text-xs font-bold">sekolah.jpg</span>
+                <span class="text-xs font-bold">images/sekolah1.jpg</span>
               </div>
               <p class="text-xs text-slate-700 mt-2 font-semibold">Tenaga Pendidik & Lingkungan Sekolah</p>
             </div>
@@ -614,7 +681,7 @@
           <h3 class="text-xl font-extrabold text-slate-900 mb-1">Pusat Unduhan (Download)</h3>
           <p class="text-xs text-slate-500 mb-4">Unduh brosur resmi, syarat pendaftaran, dan kalender akademik.</p>
           <div class="space-y-3 text-sm">
-            <a href="poster-spmb.jpg" download="Dokumentasi_SMP_Nurul_Anwar.jpg" class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-pesantren-50 transition">
+            <a href="images/poster-spmb.jpg" download="Dokumentasi_SMP_Nurul_Anwar.jpg" class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:bg-pesantren-50 transition">
               <div class="flex items-center gap-3">
                 <i class="fa-solid fa-file-image text-emas-500 text-xl"></i>
                 <div>
@@ -895,18 +962,19 @@
       }
     }
 
-    // 2. SLIDER LOGIC
+    // 2. SLIDER LOGIC (3 SLIDE)
     let currentSlide = 0;
     const slides = document.querySelectorAll('.slide');
     function showSlide(index) {
       slides.forEach((s, i) => {
         s.classList.toggle('active', i === index);
       });
-      document.querySelectorAll('.dot-0').forEach(d => {
-        d.className = index === 0 ? 'dot-0 w-8 h-2.5 rounded-full bg-emas-400 transition-all shadow' : 'dot-0 w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow';
-      });
-      document.querySelectorAll('.dot-1').forEach(d => {
-        d.className = index === 1 ? 'dot-1 w-8 h-2.5 rounded-full bg-emas-400 transition-all shadow' : 'dot-1 w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow';
+      [0, 1, 2].forEach(slideIdx => {
+        document.querySelectorAll(`.dot-${slideIdx}`).forEach(d => {
+          d.className = index === slideIdx
+            ? `dot-${slideIdx} w-8 h-2.5 rounded-full bg-emas-400 transition-all shadow`
+            : `dot-${slideIdx} w-2.5 h-2.5 rounded-full bg-white/50 transition-all shadow`;
+        });
       });
     }
     function nextSlide() { currentSlide = (currentSlide + 1) % slides.length; showSlide(currentSlide); }
